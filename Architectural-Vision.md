@@ -92,3 +92,5 @@ For example, a real estate company could create a real estate mini site that ing
 An apartment complex could create a mini site that lists all their current openings.
 
 A dealership could create a website with their vehicle inventory.
+
+Where all this data also becomes searchable in the main classifieds site or up the organizational hierarchy.
