@@ -12,6 +12,12 @@ Furthermore, the entire web app itself will be built using editor. Similar to ho
 
 The MVP will at minimum enable users to conduct the following activities:
 
-* publish ads
-* search ads
-* anonymous communication
+1. publish ads
+2. search ads
+3. anonymous communication
+
+# Publish Ads
+
+# Search Ads
+
+# Anonymous Communication
