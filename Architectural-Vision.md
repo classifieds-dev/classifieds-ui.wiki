@@ -86,3 +86,5 @@ Not part of initial MVP but in the future orgs will be able to create dedicated 
 Users will be provided with the full capabilities of druid editor to build whatever pages they want on their dedicated mini classifieds site.
 
 Users will also be able to create ad groups and forms.
+
+For example, a real estate company could create a real estate mini site that ingests their mls listings and displays them as part of the druid ecosystem.
