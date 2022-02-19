@@ -9,3 +9,5 @@ This document outlines specific ad spaces and customizations that can be made to
 # Consumer Goods
 
 # Food Products
+
+# Luxury Goods
