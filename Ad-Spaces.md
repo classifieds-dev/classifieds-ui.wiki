@@ -1,4 +1,4 @@
-Ad Spaces:
+This document outlines specific ad spaces and customizations that can be made to better support each.
 
 # Real-Estate
 
