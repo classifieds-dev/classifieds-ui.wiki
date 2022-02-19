@@ -93,6 +93,12 @@ Users will be provided with the full capabilities of druid editor to build whate
 
 Users will also be able to create ad groups and forms.
 
+blockers for forms:
+* ng-druid.form validation
+* ng-druid.refinery (data persistence)
+* panel page derivative implementation
+* nested repeating forms data conversion algorithm bug fix
+
 For example, a real estate company could create a real estate mini site that ingests their mls listings and displays them as part of the druid ecosystem.
 
 An apartment complex could create a mini site that lists all their current openings.
