@@ -28,7 +28,7 @@ There are some things that need to be done to achieve this on the editor side.
 
 The first is be able to theme the editor differently easily. Different icon and replace gray with yellowish color would probably be enough for now. I imagine the site using a yellow and black type theme like in a classifieds book. That has always kind of been the plan. Although the current site on gitlab is styled much different using more space theme. So we could also go that direction as well. Either way need to be able to change the two main things easily without hacking platform obviously. It would also be good to monitor this for misuse and possibly enforce upload restriction limits for ads.
 
-## Snippet
+## ct: Snippet
 
 usages
 * Title
@@ -40,7 +40,7 @@ Fields will be snippets slimmed down to text and markdown NOT html and script op
 * hide content type select auto enforce markdown
 * hide script textarea and span text textarea across space once occupied by script textarea.
 
-## Media
+## ct: Media
 
 Druid currently supports image uploads through the older golang rest vert-go api. That api is going away and being replaced with zero-trust signed urls. This allows direct communication fro the browser to cloud services with no middle layer required. Eliminates a server significantly reducing cost on multiple levels from infrastructure to developer time. This requires adding a crud plugin to support binary file uploads like images which would replace the verti-go api.
 
