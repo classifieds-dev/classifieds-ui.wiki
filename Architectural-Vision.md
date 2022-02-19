@@ -10,6 +10,8 @@ The druid editor experience will be at the fore front of the publishing experien
 
 Furthermore, the entire web app itself will be built using editor. Similar to how the explorer is created here the same can be achieved with ad content instead. The site could even go as far as to allow users to create their own pages like explorers for their own ad content specific to their ads for ad groups or all ads under one or multiple organizations. In theory separate mini sites could exist for each organization theme customized. However, I don't believe this will be in the initial MVP.
 
+Code in classifieds-ui will be minimized to plugins specific to classifieds. Everything else will be generisized enough to be built into the druid Angular project.
+
 The MVP will at minimum enable users to conduct the following activities:
 
 1. publish ads
