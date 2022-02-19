@@ -48,3 +48,11 @@ This document outlines specific ad spaces and customizations that can be made to
 
 * music
 * television
+* event
+  * game
+  * concert
+  * fair
+
+News
+
+* story
