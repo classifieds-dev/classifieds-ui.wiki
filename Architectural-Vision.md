@@ -18,6 +18,20 @@ The MVP will at minimum enable users to conduct the following activities:
 
 # Publish Ads
 
+Ads will be created using a trimmed down version of the druid editor.
+
+https://uhf0kayrs4.execute-api.us-east-1.amazonaws.com/pages/create-panel-page
+
+## Title
+
+## Description
+
+## Media
+
+## Category
+
+## Location
+
 # Search Ads
 
 # Anonymous Communication
