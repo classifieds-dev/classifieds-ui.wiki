@@ -34,6 +34,8 @@ The first is be able to theme the editor differently easily. Different icon and 
 
 ## Media
 
+Druid currently supports image uploads through the older golang rest vert-go api. That api is going away and being replaced with zero-trust signed urls. This allows direct communication fro the browser to cloud services with no middle layer required. Eliminates a server significantly reducing cost on multiple levels from infrastructure to developer time. This requires adding a crud plugin to support binary file uploads like images which would replace the verti-go api.
+
 ## Category
 
 ## Location
