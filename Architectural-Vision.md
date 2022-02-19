@@ -93,4 +93,8 @@ An apartment complex could create a mini site that lists all their current openi
 
 A dealership could create a website with their vehicle inventory.
 
+A store could list it inventory.
+
+A restaurant or bar could list its menu.
+
 Where all this data also becomes searchable in the main classifieds site or up the organizational hierarchy.
