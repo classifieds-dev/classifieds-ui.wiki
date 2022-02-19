@@ -98,3 +98,7 @@ A store could list it inventory.
 A restaurant or bar could list its menu.
 
 Where all this data also becomes searchable in the main classifieds site or up the organizational hierarchy.
+
+# Dedicated Repos
+
+Future plans to host mini sites as dedicated repos. Users with knowledge of Angular could alter the code being hosted by the druid ecosystem. They could also install other modules either manually or part of the druid cloud marketplace.
