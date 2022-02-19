@@ -75,4 +75,6 @@ The exception is that master pages will be their own dedicated pages instead of 
 
 This can probably just be done with a dedicated open search template or Athena table search for cost optimization. Open search is already all setup so will probably just with that for now.
 
+In the future users will be able to build their own search pages and filters dedicated to a specific category acting like a mini site for org with many ads.
+
 # Anonymous Communication
