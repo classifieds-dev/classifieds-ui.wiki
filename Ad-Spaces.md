@@ -11,3 +11,5 @@ This document outlines specific ad spaces and customizations that can be made to
 # Food Products
 
 # Luxury Goods
+
+# Services
