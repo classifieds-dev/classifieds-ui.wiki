@@ -30,6 +30,8 @@ The first is be able to theme the editor differently easily. Different icon and 
 
 ## Title
 
+This will be a snippet slimmed down to text and markdown NOT html and script option. Either need to auto select and disable or completely hide disabled features in the editor. Need to determine how to disable certain features in a plugin. What is the best global strategy for druid to accomplish this with minimum fuse.
+
 ## Description
 
 ## Media
