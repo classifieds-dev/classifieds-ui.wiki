@@ -13,6 +13,10 @@ This document outlines specific ad spaces and customizations that can be made to
 * beauty
 * health care
 
+# Jobs
+
+* deed
+
 # Food Products
 
 * grocery
