@@ -7,3 +7,5 @@ This document outlines specific ad spaces and customizations that can be made to
 # Apartments
 
 # Consumer Goods
+
+# Food Products
