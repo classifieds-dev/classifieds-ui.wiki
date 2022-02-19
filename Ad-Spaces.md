@@ -25,10 +25,11 @@ This document outlines specific ad spaces and customizations that can be made to
 
 * delivery
 
-# Online Profiles
+# Profile
 
-* twit
-* face
+* twit | mix
+* face | personal
+* link | professional
 
 # Video
 
