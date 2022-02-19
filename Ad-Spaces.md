@@ -8,11 +8,22 @@ This document outlines specific ad spaces and customizations that can be made to
 
 # Consumer Goods
 
+* clothing
+* electronics
+* beauty
+* health care
+
 # Food Products
+
+* grocery
+* restaurent
+* menu items
 
 # Luxury Goods
 
 # Services
+
+* delivery
 
 # Online Profiles
 
