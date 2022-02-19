@@ -18,7 +18,7 @@ The MVP will at minimum enable users to conduct the following activities:
 2. search ads
 3. anonymous communication
 
-# Publish Ads
+# Panel Page as Ad
 
 Ads will be created using a trimmed down version of the druid editor.
 
@@ -27,6 +27,10 @@ https://uhf0kayrs4.execute-api.us-east-1.amazonaws.com/pages/create-panel-page
 There are some things that need to be done to achieve this on the editor side.
 
 The first is be able to theme the editor differently easily. Different icon and replace gray with yellowish color would probably be enough for now. I imagine the site using a yellow and black type theme like in a classifieds book. That has always kind of been the plan. Although the current site on gitlab is styled much different using more space theme. So we could also go that direction as well. Either way need to be able to change the two main things easily without hacking platform obviously. It would also be good to monitor this for misuse and possibly enforce upload restriction limits for ads.
+
+## Properties
+
+* path: The path will be used as the category. Highly considering freeform since pre-render will automatically translate paths to s3 folder hierarchy.
 
 ## Content Type
 
@@ -56,10 +60,6 @@ usages:
 Druid currently supports image uploads through the older golang rest vert-go api. That api is going away and being replaced with zero-trust signed urls. This allows direct communication fro the browser to cloud services with no middle layer required. Eliminates a server significantly reducing cost on multiple levels from infrastructure to developer time. This requires adding a crud plugin to support binary file uploads like images which would replace the verti-go api.
 
 In the future druid will support video links like embedded youtube videos and actual video files. Possibly even 3d rendering. However, I don't consider these features part of the mvp.
-
-## Category
-
-## Location
 
 # Search Ads
 
