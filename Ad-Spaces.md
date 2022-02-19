@@ -16,8 +16,18 @@ This document outlines specific ad spaces and customizations that can be made to
 
 # Online Profiles
 
+* twit
+* face
+
 # Video
 
+ * you
+ * tick
+
 # Image
+
+ * insta
+
+insta
 
 # Audio
