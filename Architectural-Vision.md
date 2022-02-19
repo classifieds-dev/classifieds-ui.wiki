@@ -73,4 +73,6 @@ https://uhf0kayrs4.execute-api.us-east-1.amazonaws.com/dev-test-virtual-list-fle
 
 The exception is that master pages will be their own dedicated pages instead of embedded in the explorer. MVP search is free form text field and location.
 
+This can probably just be done with a dedicated open search template or Athena table search for cost optimization. Open search is already all setup so will probably just with that for now.
+
 # Anonymous Communication
