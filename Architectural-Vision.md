@@ -87,6 +87,8 @@ This will probably be achieved using aws sns though the details are bit fuzzy at
 
 It might just be better to take a hybrid approach for now. Vert-go already has all the chat / stream stuff worked out. Which is a critical piece of this. It.s all not a bad idea nor project to have in the ecosystem. Not to mention I don't have to deal with sns costs or anything like that. Instead the websocket which has ;ready been worked through can be used. Although it probably needs some love and setup on prod.
 
+The chat with websocket and cassandra would probably suffice for now as a simple chat solution that can be replaced or expanded on in the future. Rather spend time working on websocket integration into druid. Being able to generate panes from a websocket in real time or attach data coming from a websocket as panes pre-prended to existing data set on the page. That would effectively allow a panel page to be created that is a real time chat interface using panel pages.
+
 # Mini Sites
 
 Not part of initial MVP but in the future orgs will be able to create dedicated mini sites hosted on classifieds ui cloud.
