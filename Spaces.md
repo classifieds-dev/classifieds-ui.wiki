@@ -25,6 +25,20 @@ This document outlines specific ad spaces and customizations that can be made to
 
 # Luxury Goods
 
+* autos
+* homes
+* boats
+* planes
+* jewelry
+* cloths
+
+# Transportation
+
+* l
+* u
+* grub
+* dash
+
 # Services
 
 * delivery
