@@ -83,6 +83,8 @@ Users will be able to begin their conversation with another anonymously via text
 
 A leads type system could be developed to help manage this for orgs but not part of initial mvp.
 
+This will probably be achieved using aws sns though the details are bit fuzzy at the moment due to my lack of familiarity with that service.
+
 # Mini Sites
 
 Not part of initial MVP but in the future orgs will be able to create dedicated mini sites hosted on classifieds ui cloud.
