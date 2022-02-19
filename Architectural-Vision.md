@@ -29,10 +29,12 @@ There are some things that need to be done to achieve this on the editor side.
 The first is be able to theme the editor differently easily. Different icon and replace gray with yellowish color would probably be enough for now. I imagine the site using a yellow and black type theme like in a classifieds book. That has always kind of been the plan. Although the current site on gitlab is styled much different using more space theme. So we could also go that direction as well. Either way need to be able to change the two main things easily without hacking platform obviously. It would also be good to monitor this for misuse and possibly enforce upload restriction limits for ads.
 
 ## Title
+## Description
 
 This will be a snippet slimmed down to text and markdown NOT html and script option. Either need to auto select and disable or completely hide disabled features in the editor. Need to determine how to disable certain features in a plugin. What is the best global strategy for druid to accomplish this with minimum fuse.
 
-## Description
+* hide content type select auto enforce markdown
+* hide script textarea and span text textarea across space once occupied by script textarea.
 
 ## Media
 
