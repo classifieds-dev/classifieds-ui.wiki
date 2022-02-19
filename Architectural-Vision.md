@@ -42,6 +42,15 @@ Fields will be snippets slimmed down to text and markdown NOT html and script op
 
 ## ct: Media
 
+usages:
+
+* upload binary files
+  * image
+  * video
+  * audio
+  * pdf
+  * etc.
+
 Druid currently supports image uploads through the older golang rest vert-go api. That api is going away and being replaced with zero-trust signed urls. This allows direct communication fro the browser to cloud services with no middle layer required. Eliminates a server significantly reducing cost on multiple levels from infrastructure to developer time. This requires adding a crud plugin to support binary file uploads like images which would replace the verti-go api.
 
 In the future druid will support video links like embedded youtube videos and actual video files. Possibly even 3d rendering. However, I don't consider these features part of the mvp.
