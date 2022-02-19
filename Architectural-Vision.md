@@ -79,6 +79,10 @@ In the future users will be able to build their own search pages and filters ded
 
 # Anonymous Communication
 
+Users will be able to begin their conversation with another anonymously via text and/or email.
+
+A leads type system could be developed to help manage this for orgs but not part of initial mvp.
+
 # Mini Sites
 
 Not part of initial MVP but in the future orgs will be able to create dedicated mini sites hosted on classifieds ui cloud.
