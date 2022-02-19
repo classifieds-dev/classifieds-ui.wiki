@@ -78,3 +78,7 @@ This can probably just be done with a dedicated open search template or Athena t
 In the future users will be able to build their own search pages and filters dedicated to a specific category acting like a mini site for org with many ads.
 
 # Anonymous Communication
+
+# Mini Sites
+
+Not part of initial MVP but in the future orgs will be able to create dedicated mini sites hosted on classifieds ui cloud.
