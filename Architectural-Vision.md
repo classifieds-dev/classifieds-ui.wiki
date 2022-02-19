@@ -110,3 +110,9 @@ Where all this data also becomes searchable in the main classifieds site or up t
 Future plans to host mini sites as dedicated repos. Users with knowledge of Angular could alter the code being hosted by the druid ecosystem. They could also install other modules either manually or part of the druid cloud marketplace.
 
 The code could either be hosted in their own dedicated repo or one auto generated. At this point it would also be possible to setup different dns routing to host the mini site. At which point the site is no longer a mini site but compleltely different web experience sitting on top of the druid architecture and cloud infrastructure.
+
+# Commerce
+
+Future plans to allow commerce to be conducted on druid ecosystem.
+
+Would like to provide users with flexibility of payment processing vendor but also provide worthy default like strip / firebase.
