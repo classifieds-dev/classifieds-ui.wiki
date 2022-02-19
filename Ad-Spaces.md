@@ -15,3 +15,9 @@ This document outlines specific ad spaces and customizations that can be made to
 # Services
 
 # Online Profiles
+
+# Video
+
+# Image
+
+# Audio
