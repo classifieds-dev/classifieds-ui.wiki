@@ -97,6 +97,8 @@ A store could list it inventory.
 
 A restaurant or bar could list its menu.
 
+Anyone really with an idea but no programming experience could realize a web page, pop-up or otherwise.
+
 Where all this data also becomes searchable in the main classifieds site or up the organizational hierarchy.
 
 # Dedicated Repos
