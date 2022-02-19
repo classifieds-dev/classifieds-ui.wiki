@@ -46,6 +46,8 @@ Fields will be snippets slimmed down to text and markdown NOT html and script op
 * hide content type select auto enforce markdown
 * hide script textarea and span text textarea across space once occupied by script textarea.
 
+If users can include location in any form on the ad than a process will be needed to infer the location from the content. In contract to having a dedicated selector to those a location. This could be achieved by allowing panel pages themselves to be included in content selector. When a panel page is included in this way its rendered state is what would be displayed in the editor pane. In this case there could be a panel page that has just auto complete tied to datasource for location. Which is actually something I already have on one of the demos for a location explorer.
+
 ### Media
 
 usages:
