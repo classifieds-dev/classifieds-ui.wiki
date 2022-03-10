@@ -69,7 +69,7 @@ In the future druid will support video links like embedded youtube videos and ac
 
 Searching will be derivative in concept of this demo page.
 
-https://uhf0kayrs4.execute-api.us-east-1.amazonaws.com/dev-test-virtual-list-flex-v1/character/1011334
+https://ng-druid.github.io/dev-test-virtual-list-flex-v1/character/1011334
 
 The exception is that master pages will be their own dedicated pages instead of embedded in the explorer. MVP search is free form text field and location.
 
